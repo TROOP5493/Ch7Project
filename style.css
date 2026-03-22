@@ -1,0 +1,42 @@
+body {
+    font-family: Comic Sans MS, Arial;
+    text-align: center;
+    background-color: #f0f8ff;
+}
+
+/* Navigation */
+.nav a {
+    text-decoration: none;
+    padding: 10px;
+    font-size: 20px;
+    color: black;
+}
+
+.nav a:hover {
+    background-color: yellow;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+/* Bottom link */
+.bottom {
+    margin: 30px;
+}
